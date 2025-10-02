@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <title>Simple Portfolio — HTML & CSS</title>
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div class="avatar">IK</div>
+      <div class="name">Igwe Kelvin</div>
+      <div class="role">Front-end Developer</div>
+      <div class="bio">I build accessible, responsive websites using plain HTML & CSS. Below are a few projects and contact details.</div>
+      <div class="contact">
+        <div class="chip">📧 kelvin@example.com</div>
+        <div class="chip">📍 Port Harcort, Nigeria, West-Africa</div>
+        <div class="chip">💼 Available for freelance</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="hero">
+        <div class="hero-left">
+
+          <h1 class="headline">Hi — I'm Kelvin. I craft delightful web experiences.</h1>
+
+          <p class="sub">Focused on semantic markup, maintainable CSS, and fast performance.</p>
+        </div>
+        <a class="cta" href="#projects">See projects</a>
+      </section>
+
+      <section id="projects">
+        <h2 style="margin:6px 0 12px">Selected Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='300'><rect width='100%' height='100%' fill='%23e6eefc'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%230b74de' font-size='22'>Project Screenshot</text></svg>" alt="project screenshot">
+            <h3 class="project-title">Portfolio Site</h3>
+            <p class="project-desc">A fast, accessible portfolio built with semantic HTML and CSS grid/flex layout.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsive</span></div>
+          </article>
+
+          <article class="card">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='300'><rect width='100%' height='100%' fill='%23eafde9'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%234bbf91' font-size='22'>Project Screenshot</text></svg>" alt="project screenshot">
+            <h3 class="project-title">Landing Page</h3>
+            <p class="project-desc">A marketing landing page demonstrating hero sections and simple forms (no JS).</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Forms</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel" style="margin-top:16px">
+        <h3 style="margin:0 0 8px">About</h3>
+        <p class="small">I enjoy turning design ideas into lean HTML and CSS — focusing on clarity, accessibility, and performance. Building with just markup and styles forces good structure and progressive enhancement.</p>
+      </section>
+
+      <section class="panel">
+        <h3 style="margin:0 0 8px">Contact</h3>
+        <p class="small">Prefer email — kelvin@example.com — or use the details in the sidebar.</p>
+      </section>
+
+      <footer>© 2025 Igwe Kelvin — Built with HTML & CSS</footer>
+    </main>
+  </div>
+</body>
+</html>
